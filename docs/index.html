@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paymonth: which month does the dividend cash land?</title>
+<meta name="description" content="Dividend cash by payable month for your holdings. Declared and estimated payments kept apart.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;700&family=Fragment+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fx.css"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="top"><a class="brand" href="#">paymonth</a><nav><a href="#plan">Your plan</a><a href="#rules">Rules</a></nav></header>
+<main>
+<section class="hero">
+<p class="eyebrow">Dividend cashflow · by payable month</p>
+<h1 id="h1">When does<br>the cash <em>land</em>?</h1>
+<p class="lede">Microsoft declared $0.91 on 10 June 2026, with an ex-date of 20 August and payment on 10 September. On 100 shares, that $91 belongs to <b>September</b>. Not June, not August.</p>
+</section>
+<section id="plan">
+<div class="edit card"><h2>Your holdings</h2><p class="muted">Stays in your browser. Nothing is sent anywhere.</p><div id="rows"></div><button class="chip" id="add">+ add a holding</button></div>
+<div class="sum" id="sum" aria-live="polite"></div>
+<div class="chartbox"><svg id="bars" viewBox="0 0 900 340" role="img" aria-label="Dividend cash by payable month"></svg></div>
+<p class="legend"><span class="sw solid"></span> declared by the company <span class="sw hatch"></span> estimated (last regular amount, same spacing; special dividends not repeated). Tap a month for its payments.</p>
+<div class="card detail" id="detail"><p class="muted">Select a month.</p></div>
+</section>
+<section id="rules" class="cols">
+<div><h3>Which month</h3><p>Each payment is assigned to its payable date. The declaration date and ex-dividend date are shown beside it but never move the cash.</p></div>
+<div><h3>Declared vs estimated</h3><p>Declared rows come from the company's own announcements as listed by Nasdaq. Beyond the last announcement the page projects forward and marks it as an estimate. Companies can change or skip a dividend.</p></div>
+<div><h3>Limits</h3><p>Gross, before tax and withholding. Per-share amounts only; no reinvestment. Twelve Nasdaq-listed payers are included, because the data source returns history only for those. Data fetched <span id="fetched"></span>. Not investment advice.</p></div>
+</section>
+</main>
+<footer><span>paymonth</span><a href="https://github.com/Aditya2375/paymonth">Source on GitHub</a></footer>
+<script src="fx.js"></script><script src="calc.js"></script><script src="app.js"></script></body></html>
